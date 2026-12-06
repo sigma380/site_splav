@@ -1,0 +1,20 @@
+services:
+  backend:
+    build: ./backend
+    container_name: site
+    restart: always
+    env_file:
+      - .env
+
+  nginx:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: site_nginx
+    restart: always
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - backend

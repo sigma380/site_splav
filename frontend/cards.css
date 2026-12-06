@@ -1,0 +1,344 @@
+/* ==========================================================================
+   ИМПОРТЫ И БАЗОВЫЕ НАСТРОЙКИ
+   ========================================================================== */
+@import url("./vars.css");
+
+
+/* Общие стили для текстов */
+.div7 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  position: relative;
+}
+
+.frame2 {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+
+/* ==========================================================================
+   УНИВЕРСАЛЬНАЯ СЕТКА КАРТОЧЕК
+   ========================================================================== */
+.related-grid {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.img-card {
+  border-radius: 8px;
+  border-style: solid;
+  border-color: #3a4046;
+  border-width: 1px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-end;
+  aspect-ratio: 344 / 200;
+  height: auto;
+  width: calc((100% - 16px) / 2);
+  min-width: 344px;
+  flex-grow: 1;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  position: relative;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  text-decoration: none;
+}
+
+@media screen and (min-width: 740px) {
+  .img-card {
+    flex-grow: 0 !important;
+    max-width: calc((1200px - 16px) / 2);
+  }
+}
+
+
+/* Единый стиль заголовков разделов (как .div8 на главной) */
+.div8 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  position: relative;
+  margin: 0;
+  width: 100%;
+}
+
+.related-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   1. СЕКЦИЯ HERO (ОПИСАНИЕ УСЛУГИ)
+   ========================================================================== */
+.service-hero {
+  background: #31363d;
+  padding: 48px 20px 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.service-title {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 48px;
+  line-height: 110%;
+  font-weight: 700;
+  position: relative;
+  margin: 0;
+  width: 100%;
+}
+/* Обновляем контейнер содержимого Hero, чтобы он центрировался и имел те же отступы сетки, что и .related-grid */
+.service-hero-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Делаем картинку в Hero полным аналогом .img-card по геометрии */
+.service-main-img {
+  border-radius: 8px;
+  border: 1px solid #3a4046;
+  aspect-ratio: 344 / 200;
+  height: auto;
+  width: calc((100% - 16px) / 2);
+  min-width: 344px;
+  flex-grow: 1;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  object-fit: cover;
+  padding: 0 !important;
+}
+
+@media screen and (min-width: 740px) {
+  .service-main-img {
+    flex-grow: 0 !important;
+    max-width: calc((1200px - 16px) / 2);
+  }
+}
+
+.service-description {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media screen and (min-width: 740px) {
+  .service-description {
+    width: calc((100% - 16px) / 2);
+    max-width: calc((1200px - 16px) / 2);
+    flex-grow: 0;
+    flex-shrink: 0;
+  }
+}
+
+.service-desc-text {
+  color: #c4c4c4;
+  margin: 0;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 150%;
+  font-weight: 400;
+}
+
+.service-price {
+  color: #b13f2b;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   2. СЕКЦИЯ СМЕЖНЫХ ЭТАПОВ
+   ========================================================================== */
+.related-services {
+  background: #31363d;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.related-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.related-container .section-heading {
+  width: 100%;
+  margin: 0;
+}
+/* ==========================================================================
+   СЕКЦИЯ ПРОЦЕССА (.process-section)
+   ========================================================================== */
+.process-section {
+  background: #31363d;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.process-main-title {
+  color: #ffffff;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 28px;
+  line-height: 125%;
+  font-weight: 700;
+  margin: 0;
+}
+
+.process-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.process-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.process-bullet {
+  width: 8px;
+  height: 8px;
+  min-width: 8px;
+  border-radius: 50%;
+  background: #b13f2b;
+  margin-top: 8px;
+}
+
+.process-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.process-item-title {
+  color: #ffffff;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 18px;
+  line-height: 135%;
+  font-weight: 600;
+  margin: 0;
+}
+
+.process-item-desc {
+  color: #c4c4c4;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 150%;
+  font-weight: 400;
+  margin: 0;
+}
+
+.process-footer-text {
+  color: #c4c4c4;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 155%;
+  font-weight: 400;
+}
+
+@media screen and (max-width: 573px) {
+  .process-section {
+    padding: 32px 16px;
+    gap: 20px;
+  }
+
+  .process-main-title {
+    font-size: 24px !important;
+  }
+
+  .process-item-title {
+    font-size: 16px;
+  }
+}
+
+/* ==========================================================================
+   3. МЕДИА-ЗАПРОСЫ (АДАПТИВНОСТЬ)
+   ========================================================================== */
+@media (max-width: 573px ) {
+  .service-title {
+    font-size: 32px !important;
+  }
+  .section-heading,
+  .process-main-title {
+    font-size: 24px !important;
+  }
+}
+
+@media (max-width: 384px ) {
+  .service-title {
+    font-size: 26px !important;
+  }
+} 
+@media screen and (max-width: 739px) {
+  .service-hero-content,
+  .related-grid {
+    flex-direction: column !important;
+    gap: 16px !important;
+  }
+
+  .img-card{
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    aspect-ratio: 344 / 200 !important;
+    height: auto !important;
+  }
+}

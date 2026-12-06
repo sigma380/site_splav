@@ -1,0 +1,109 @@
+<section class="calculation-request" id="calculation-anchor">
+      <div class="calculation-header">
+        <h2 class="div22">Оставьте заявку на расчёт</h2>
+
+        <p class="div26">
+          Пришлите чертёж или описание заказа — мы подготовим коммерческое
+          предложение и ответим на ваши вопросы по изготовлению металлоизделий.
+        </p>
+      </div>
+
+      <div class="calculation-content">
+        <form class="calculation-form" action="#" method="POST" enctype="multipart/form-data">
+
+          <div class="field-drawing">
+            <span class="form-field-title">Прикрепите чертёж</span>
+
+            <label class="drawing-dropzone" for="fileInput">
+              <span class="dropzone-text-main" id="dropzoneText">
+                Перетащите файлы сюда или выберите их на компьютере
+              </span>
+
+              <span class="pdf-dwg-dxf-jpg-zip-10">
+                PDF, DWG, DXF, JPG или ZIP до 10 МБ
+              </span>
+
+              <input
+                type="file"
+                id="fileInput"
+                name="order_files"
+                multiple
+                accept=".pdf,.dwg,.dxf,.jpg,.jpeg,.zip"
+              />
+            </label>
+          </div>
+
+          <div class="field-description">
+            <label class="form-field-title" for="orderDescriptionInput">Описание заказа</label>
+            <textarea
+              id="orderDescriptionInput"
+              class="description-input"
+              name="order_description"
+              placeholder="Укажите материал, размеры, толщину, количество деталей и требования к обработке"
+            ></textarea>
+          </div>
+
+          <div class="field-contact">
+            <label class="form-field-title" for="orderContactInput">Контактные данные</label>
+            <textarea id="contactInput" class="contact-input" name="user_contact" rows="1" placeholder="Телефон или Email для связи"></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="submit-button" id="submitOrderBtn">
+              Отправить заявку
+            </button>
+
+            <div class="consent">
+              <input
+                type="checkbox"
+                id="consentCheckbox"
+                name="personal_data_agreement"
+                style="accent-color: #b13f2b; width: 18px; height: 18px; cursor: pointer; margin: 0;"
+              />
+
+              <div class="div29">
+                <span class="div-29-span">Подтверждаю согласие на </span>
+                <a href="politics.html" class="div-29-span2">обработку персональных данных</a>
+              </div>
+            </div>
+          </div>
+        </form>
+
+        <div class="calculation-info">
+          <div class="div9">Что мы учтём</div>
+
+          <ul class="info-list">
+            <li class="frame3">
+              <div class="div30">
+                <span class="div-30-span2">Материал, толщина и тип металла</span>
+              </div>
+            </li>
+
+            <li class="frame4">
+              <div class="div30">
+                <span class="div-30-span2">Размеры, допуски и количество деталей</span>
+              </div>
+            </li>
+
+            <li class="frame5">
+              <div class="div31">
+                <span class="div-31-span2">Требования к сварке, резке, обработке и покраске</span>
+              </div>
+            </li>
+
+            <li class="frame6">
+              <div class="div32">
+                <span class="div-32-span2">Сроки поставки и условия отгрузки</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="info-note">
+            <div class="div33">
+              Если чертежа пока нет, опишите задачу — мы поможем с выбором
+              технологии и подготовкой проекта.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>

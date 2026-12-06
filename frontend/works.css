@@ -1,0 +1,181 @@
+/* ==========================================================================
+   ОБЩИЕ СБРОСЫ И БАЗОВЫЕ НАСТРОЙКИ СТРАНИЦЫ ВИДОВ РАБОТ
+   ========================================================================== */
+.works-page,
+.works-page * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.works-page {
+  background: #31363d;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Шапка (Hero) — тянется на всю ширину, без ограничения max-width */
+.works-hero {
+  padding: 48px 20px 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.works-hero-text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+  /* ⚡️ Текст больше не сжимается, а идет на всю ширину родителя */
+}
+
+.works-title {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 48px;
+  line-height: 110%;
+  font-weight: 700;
+  width: 100%;
+}
+
+.works-subtitle {
+  color: #b3b9c1;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 18px;
+  line-height: 150%;
+  font-weight: 400;
+  width: 100%;
+}
+
+/* Секции с категориями — тоже на всю ширину */
+.works-section {
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.works-section-last {
+  padding-bottom: 48px;
+}
+
+.works-category-title {
+  color: #b13f2b;
+  text-align: left;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 28px;
+  line-height: 110%;
+  font-weight: 600;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   ЕДИНАЯ СЕТКА КАРТОЧЕК (Ограничение 1200px применяется ТОЛЬКО к ней)
+   ========================================================================== */
+.works-grid {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  width: 100%;
+  margin: 0 auto;    /* Центрирование сетки на больших экранах */
+}
+
+/* Сама пропорциональная карточка */
+.works-card {
+  border-radius: 8px;
+  border: 1px solid #3a4046;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  
+  /* Пропорции 344/200 */
+  aspect-ratio: 344 / 200;
+  height: auto;
+  
+  /* Базовый расчет на 2 колонки */
+  width: calc((100% - 16px) / 2);
+  min-width: 344px;
+  
+  flex-shrink: 0;
+  position: relative;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  text-decoration: none; /* Убираем подчеркивание для ссылок-карточек */
+}
+
+/* Плашка с текстом на карточке */
+.works-card-frame {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.works-card-text {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Привязка путей к картинкам через чистый CSS */
+.card-img-0 { background-image: url('foto/metal_konstr.png'); }
+.card-img-1 { background-image: url('foto/metal_parts.png'); }
+.card-img-2 { background-image: url('foto/svarka.png'); }
+.card-img-3 { background-image: url('foto/lazer_rezka.jpg'); }
+.card-img-4 { background-image: url('foto/gibka_met.png'); }
+.card-img-5 { background-image: url('foto/tokarn_rab1.png'); }
+.card-img-6 { background-image: url('foto/frezerovka.png'); }
+.card-img-7 { background-image: url('foto/sverilniye_rab.png'); }
+.card-img-8 { background-image: url('foto/shot_blasting.png'); }
+.card-img-9 { background-image: url('foto/powder_coating.png'); }
+.card-img-10 { background-image: url('foto/mokraya_pokraska.png'); }
+
+/* ==========================================================================
+   АДАПТИВНОСТЬ ДЛЯ МОБИЛЬНЫХ ЭКРАНОВ
+   ========================================================================== */
+@media (max-width: 450px) {
+  .works-title {
+    font-size: 32px !important;
+  }
+  .works-category-title {
+    font-size: 24px !important;
+  }
+}
+
+@media screen and (max-width: 739px) {
+  .works-grid {
+    flex-direction: column !important;
+    gap: 16px !important;
+  }
+  
+  .works-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    aspect-ratio: 344 / 200 !important;
+    height: auto !important;
+  }
+}

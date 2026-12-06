@@ -1,0 +1,202 @@
+/* ==========================================================================
+   УНИКАЛЬНЫЕ СТИЛИ КОНТЕНТА СТРАНИЦЫ О КОМПАНИИ (ABOUT_COMPANY.CSS)
+   ========================================================================== */
+
+/* --- 1. ГЛАВНЫЙ КОНТЕЙНЕР --- */
+.about-company {
+  padding: 48px 20px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 32px !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  align-self: stretch !important;
+  position: relative !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+/* --- 2. СЕКЦИИ И ИХ ЭЛЕМЕНТЫ --- */
+
+.about-company-intro {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+  align-items: flex-start !important;
+  align-self: stretch !important;
+}
+
+.about-company-section {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+  align-items: flex-start !important;
+  align-self: stretch !important;
+}
+
+/* Главный заголовок страницы (H1) */
+.div22 {
+  color: #ffffff !important;
+  text-align: left !important;
+  font-family: "Inter-Bold", sans-serif !important;
+  font-size: 48px !important;
+  line-height: 110% !important;
+  font-weight: 700 !important;
+  margin: 0 !important;
+}
+
+/* Подзаголовки секций (H2) */
+.about-section-title {
+  color: #ffffff !important;
+  text-align: left !important;
+  font-family: "Inter-SemiBold", sans-serif !important;
+  font-size: 28px !important;
+  line-height: 120% !important;
+  font-weight: 600 !important;
+  margin: 0 !important;
+}
+
+/* Обычные текстовые параграфы */
+.div23, .div24 {
+  color: #c4c4c4 !important;
+  text-align: left !important;
+  font-family: "Inter-Medium", sans-serif !important;
+  font-size: 16px !important;
+  line-height: 150% !important;
+  font-weight: 400 !important;
+  margin: 0 !important;
+}
+.about-section-text {
+  color: #c4c4c4 !important;
+  text-align: left !important;
+  font-family: "Inter-Bold", sans-serif !important;
+  font-size: 16px !important;
+  line-height: 150% !important;
+  font-weight: 700 !important;
+  margin: 0 !important;
+
+}
+
+
+/* --- 3. СЕТКА ПРЕИМУЩЕСТВ И КАРТОЧЕК (.div25) --- */
+.advantages-list .div-25-span3 {
+  position: relative !important;
+  padding-left: 20px !important; /* Отступ под точку для заголовка */
+}
+
+.advantages-list .div-25-span3::before {
+  content: "" !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: 8px !important;
+  width: 6px !important;
+  height: 6px !important;
+  background-color: #b13f2b !important; /* Оранжевый кружочек */
+  border-radius: 50% !important;
+}
+
+.advantages-list .div-25-span4 {
+  position: relative !important;
+  padding-left: 20px !important; /* Выравниваем текст под заголовок с точкой */
+}
+.div25 {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)) !important; 
+  gap: 20px 48px !important; 
+  align-self: stretch !important;
+  position: relative !important;
+  margin: 0 !important;
+}
+
+.advantage-item {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  position: relative !important;
+}
+
+/* --- ОБЩИЕ СТИЛИ ЗАГОЛОВКОВ И ТЕКСТА (БЕЗ ОТСТУПОВ PADDING-LEFT) --- */
+.div-25-span3 {
+  color: #ffffff !important;
+  font-family: "Inter-SemiBold", sans-serif !important;
+  font-size: 18px !important;
+  line-height: 140% !important;
+  font-weight: 600 !important;
+  margin: 0 !important;
+  display: block !important;
+}
+
+.div-25-span4 {
+  color: #b3b9c1 !important;
+  font-family: "Inter-Regular", sans-serif !important;
+  font-size: 15px !important;
+  line-height: 150% !important;
+  font-weight: 400 !important;
+  margin: 0 !important;
+  display: block !important;
+}
+/* Заголовок с цифрой без дополнительного отступа слева */
+.quality-list .div-25-span3 {
+  padding-left: 0 !important;
+  margin: 0 !important;
+}
+
+/* Красим цифры в оранжевый */
+.quality-list .list-num {
+  color: #b13f2b !important;
+  font-family: "Inter-Bold", sans-serif !important;
+  font-weight: 700 !important;
+  margin-right: 4px !important;
+}
+
+/* Серый текст со сдвигом вправо (точно так же, как в «Едином окне») */
+.quality-list .div-25-span4 {
+  position: relative !important;
+  padding-left: 23px !important; /* Делаем такой же боковой сдвиг, как и в других блоках */
+  margin: 0 !important;
+}
+
+/* --- 2. СЕКЦИЯ С КРУЖОЧКАМИ («Технологические возможности») --- */
+.bullet-list .div-25-span4 {
+  position: relative !important;
+  padding-left: 20px !important; /* Отступ только там, где есть точки */
+}
+
+.bullet-list .div-25-span4::before {
+  content: "" !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: 8px !important;
+  width: 6px !important;
+  height: 6px !important;
+  background-color: #b13f2b !important; /* Оранжевая точка */
+  border-radius: 50% !important;
+}
+
+
+
+/* ==========================================================================
+   АДАПТИВНЫЕ МЕДИА-ЗАПРОСЫ
+   ========================================================================== */
+
+/* Планшеты (от 751px до 950px) */
+@media screen and (min-width: 751px) and (max-width: 950px) {
+  .about-company { padding: 36px 24px !important; gap: 24px !important; }
+  .div22 { font-size: 40px !important; }
+  .about-section-title { font-size: 24px !important; }
+  .div25 { gap: 16px 32px !important; }
+}
+
+/* Смартфоны (до 560px) */
+@media screen and (max-width: 560px) {
+  .about-company { padding: 24px 20px !important; gap: 20px !important; }
+  .div22 { font-size: 32px !important; }
+  .div23, .div24, .about-section-text { font-size: 15px !important; line-height: 150% !important; }
+  .about-section-title { font-size: 22px !important; }
+  .div25 { grid-template-columns: 1fr !important; gap: 16px !important; }
+  .div-25-span3 { font-size: 17px !important; }
+  .div-25-span4 { font-size: 14px !important; padding-left: 0 !important; }
+  .div-25-span3::before { display: none !important; } /* На узких экранах точки можно убрать для экономии места, либо оставить по желанию */
+}

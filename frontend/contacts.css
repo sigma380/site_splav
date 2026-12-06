@@ -1,0 +1,137 @@
+/* ==========================================================================
+   СТИЛИ БЛОКА КОНТАКТОВ (СТРАНИЦА КОНТАКТОВ)
+   ========================================================================== */
+.main-contacts,
+.main-contacts * {
+  box-sizing: border-box;
+}
+
+.main-contacts {
+  padding: 48px 20px 48px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+  background: #31363d;
+  width: 100% !important;
+}
+
+.frame-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 100% !important;
+  position: relative;
+}
+
+.main-contacts .div11 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 48px;
+  line-height: 110%;
+  font-weight: 700;
+  position: relative;
+  align-self: stretch;
+}
+
+.main-contacts .div12 {
+  color: #c4c4c4;
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 16px;
+  line-height: 150%;
+  font-weight: 500;
+  position: relative;
+  align-self: stretch;
+}
+
+/* ==========================================================================
+   СТИЛИЗАЦИЯ БЛОКОВ КОНТАКТОВ (ТОЧКА КРАСНАЯ, ТЕКСТ БЕЛЫЙ/СЕРЫЙ)
+   ========================================================================== */
+
+/* Сетка контактов (аналог .div25 с главной страницы) */
+.contacts-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(344px, 1fr)) !important;
+  gap: 16px 48px !important;
+  align-self: stretch !important;
+  position: relative !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+   
+.main-contacts .contact-item {
+  text-align: left;
+  position: relative;
+  align-self: stretch;
+}
+
+.main-contacts .contact-list {
+  list-style-type: none !important;
+  padding-left: 0 !important;
+  margin: 0 !important;
+  position: relative;
+}
+
+.main-contacts .contact-list li {
+  position: relative !important;
+  padding-left: 20px !important;
+  margin: 0 !important;
+}
+
+/* 🔴 Аккуратный красный кружок-маркер перед заголовком пункта */
+.main-contacts .contact-list .contact-title::before {
+  content: "" !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: 7px !important;
+  width: 6px !important;
+  height: 6px !important;
+  background-color: #b13f2b !important;
+  border-radius: 50% !important;
+}
+
+/* Стиль для заголовка: теперь чисто белый, без ошибочного рыжего градиента */
+.main-contacts .contact-title {
+  color: #ffffff !important;
+  background: none !important;
+  -webkit-text-fill-color: initial !important;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 16px;
+  line-height: 150%;
+  font-weight: 500;
+}
+
+/* Стиль для описания / значения под заголовком */
+.main-contacts .contact-desc {
+  color: #b3b9c1 !important;
+  background: none !important;
+  -webkit-text-fill-color: initial !important;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15px;
+  line-height: 150%;
+  font-weight: 400;
+  margin-top: 2px;
+}
+
+/* Мобильный медиазапрос для заголовка */
+@media (max-width: 450px) {
+  .main-contacts .div11 {
+    font-size: 32px !important;
+  }
+}
+@media screen and (max-width: 560px) {
+  .contacts-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+}

@@ -1,0 +1,494 @@
+
+/* ==========================================================================
+   1. СЕКЦИЯ HERO (ГЛАВНЫЙ БАННЕР)
+   ========================================================================== */
+.hero {
+  background: #31363d;
+  padding: 48px 20px 48px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.div5 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 48px;
+  line-height: 110%;
+  font-weight: 700;
+  position: relative;
+  align-self: stretch;
+}
+
+.div6 {
+  color: #b3b9c1;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 18px;
+  line-height: 150%;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+
+.hero-actions {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-wrap: wrap; 
+  align-self: stretch;
+  position: relative;
+}
+
+.btn-primary {
+  border: none;
+  font: inherit;
+  cursor: pointer;
+  outline: none;
+  background: #b13f2b;
+  border-radius: 4px;
+  padding: 16px 32px 16px 32px;
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+  text-decoration: none; 
+}
+
+.div7 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  position: relative;
+}
+
+.btn-secondary {
+  background: none;
+  font: inherit;
+  cursor: pointer;
+  outline: none;
+  border-radius: 4px;
+  border-style: solid;
+  border-color: #ffffff;
+  border-width: 1px;
+  padding: 16px 32px 16px 32px;
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+  text-decoration: none; 
+}
+
+.btn-primary, .btn-secondary {
+  width: 220px !important; 
+  flex: none !important;
+  display: flex !important;
+  flex-direction: row;
+  justify-content: center !important;
+  align-items: center !important;
+  padding: 16px 32px 16px 32px;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font: inherit;
+  cursor: pointer;
+  outline: none;
+  position: relative;
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   2. СЕКЦИЯ SERVICES (НАШИ УСЛУГИ)
+   ========================================================================== */
+.services {
+  background: #31363d;
+  padding: 24px 20px 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.div8 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  position: relative;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+  gap: 16px; 
+  align-self: stretch;
+  position: relative;
+  width: 100%;
+  align-items: flex-start; 
+}
+
+.card {
+  background: #2c3035;
+  border-radius: 8px;
+  border-style: solid;
+  border-color: #3a4046;
+  border-width: 1px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%; 
+  height: auto; 
+  position: relative;
+  box-sizing: border-box;
+}
+
+.div9 {
+  color: #b13f2b;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.div10 { flex-shrink: 0; width: 244px; height: 17px; position: relative; }
+.div11 {
+  color: #c4c4c4;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  width: 100%;
+  bottom: 0%;
+  top: 0%;
+  height: 100%;
+}
+.div12 { flex-shrink: 0; width: 145px; height: 17px; position: relative; }
+.div13 { flex-shrink: 0; width: 123px; height: 17px; position: relative; }
+.div14 { flex-shrink: 0; width: 101px; height: 17px; position: relative; }
+.div15 { flex-shrink: 0; width: 100px; height: 17px; position: relative; }
+.div16 { flex-shrink: 0; width: 113px; height: 17px; position: relative; }
+.div17 { flex-shrink: 0; width: 78px; height: 17px; position: relative; }
+.div18 { flex-shrink: 0; width: 138px; height: 17px; position: relative; }
+.div19 { flex-shrink: 0; width: 220px; height: 17px; position: relative; }
+.div20 { flex-shrink: 0; width: 136px; height: 17px; position: relative; }
+.div21 { flex-shrink: 0; width: 112px; height: 16px; position: relative; }
+
+/* ==========================================================================
+   3. СЕКЦИЯ PORTFOLIO (ВИДЫ РАБОТ)
+   ========================================================================== */
+.portfolio {
+  background: #31363d;
+  padding: 24px 20px 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.portfolio-grid {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-wrap: wrap; 
+  gap: 16px; 
+  align-self: stretch;
+  position: relative;
+  width: 100%;
+  margin: 0 auto; 
+}
+
+.img-card {
+  border-radius: 8px;
+  border-style: solid;
+  border-color: #3a4046;
+  border-width: 1px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-end;
+  aspect-ratio: 344 / 200; 
+  height: auto; 
+  width: calc((100% - 16px) / 2); 
+  min-width: 344px; 
+  flex-grow: 1; 
+  flex-shrink: 0; 
+  box-sizing: border-box;
+  position: relative;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Фоны карточек порфолио (вынесены из HTML) */
+.card-svarka { background-image: url('foto/svarka.png'); }
+.card-lazer  { background-image: url('foto/lazer_rezka0.png'); }
+.card-tokarn { background-image: url('foto/tokarn_rab.png'); }
+.card-gibka  { background-image: url('foto/gibka_met.png'); }
+
+.frame2 {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+
+/* ==========================================================================
+   4. СЕКЦИЯ ABOUT-COMPANY (О КОМПАНИИ)
+   ========================================================================== */
+.about-company {
+  background: #31363d;
+  padding: 48px 20px 48px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.div23, .div24 {
+  width: 100%;
+  max-width: none;
+  align-self: stretch;
+  box-sizing: border-box;
+}
+
+.div23 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 18px;
+  line-height: 150%;
+  font-weight: 600;
+  position: relative;
+  align-self: stretch;
+}
+
+.div24 {
+  color: #b3b9c1;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 18px;
+  line-height: 150%;
+  font-weight: 400;
+  position: relative;
+  align-self: stretch;
+}
+
+.div25 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(344px, 1fr)); 
+  gap: 16px 48px;
+  align-self: stretch;
+  position: relative;
+  font-size: 16px !important; 
+}
+
+.div25 ul {
+  list-style-type: none !important;
+  padding-left: 0 !important;
+  margin: 0 !important;
+}
+
+.div25 li {
+  position: relative !important;
+  padding-left: 20px !important;
+  margin: 0 0 12px 0 !important;
+}
+
+.advantage-item ul:first-child li::before {
+  content: "" !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: 8px !important;
+  width: 6px !important;
+  height: 6px !important;
+  background-color: #b13f2b !important; 
+  border-radius: 50% !important;
+}
+
+.advantage-item ul:last-child li::before {
+  content: none !important;
+}
+
+.advantage-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-left: 0;
+}
+
+.advantage-item ul:first-child {
+  margin: 0;
+  list-style-position: outside; 
+  padding-left: 20px; 
+}
+
+.advantage-item ul:last-child {
+  margin: 0;
+  list-style-type: none; 
+  padding-left: 20px;    
+}
+
+.advantage-item li {
+  margin: 0;
+}
+
+.div-25-span {
+  display: block; 
+  margin-bottom: 0px; 
+  align-self: stretch;
+  color: #ffffff;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-size: 18px;
+  line-height: 150%;
+  font-weight: 400;
+}
+
+.div-25-span2, 
+.div-25-span3, 
+.div-25-span5 {
+  color: #ffffff !important;
+  font-family: "Inter-SemiBold", sans-serif !important;
+  font-size: 18px !important;
+  line-height: 140% !important;
+  font-weight: 600 !important;
+  display: block !important;
+  -webkit-text-fill-color: initial !important;
+  background: none !important;
+}
+
+.div-25-span4,
+.advantage-item ul:last-child li {
+  color: #b3b9c1 !important;
+  font-family: "Inter-Regular", sans-serif !important;
+  font-size: 15px !important;
+  line-height: 150% !important;
+  font-weight: 400 !important;
+  display: block !important;
+  margin-top: 4px !important;
+  -webkit-text-fill-color: initial !important;
+  background: none !important;
+}
+
+/* ==========================================================================
+   5. МЕДИА-ЗАПРОСЫ (АДАПТИВНОСТЬ)
+   ========================================================================== */
+@media (max-width: 450px) {
+  .div5 {
+    font-size: 32px !important;
+  }
+  .div8, .div22 {
+    font-size: 24px !important;
+  }
+  .btn-primary, .btn-secondary {
+    width: 100% !important;
+  }
+}
+
+@media screen and (max-width: 560px) {
+  .services-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+  
+  .card {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+  }
+
+  .portfolio-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 16px !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+  
+  .img-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    aspect-ratio: 344 / 200 !important;
+    height: auto !important;
+  }
+
+  .div25 {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+  
+  .advantage-item {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+  
+  .div-25-span2, 
+  .div-25-span3, 
+  .div-25-span4, 
+  .div-25-span5, 
+  .advantage-item li {
+    white-space: normal !important;
+    max-width: 100% !important;
+    width: auto !important;
+  }
+}

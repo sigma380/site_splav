@@ -1,0 +1,145 @@
+/* ==========================================================================
+   ТОЧНЫЕ СТИЛИ ДЛЯ СТРАНИЦЫ ПОЛИТИКИ (ПОД ТВОЙ HTML)
+   ========================================================================== */
+
+.i-pad-mini-8-3,
+.i-pad-mini-8-3 * {
+  box-sizing: border-box;
+}
+
+/* Главный контейнер контента */
+.frame-19 {
+  padding: 48px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+  background: #31363d;
+}
+
+/* Главный заголовок H1 (Политика обработки данных) */
+.frame-19 .div5 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 48px;
+  line-height: 110%;
+  font-weight: 700;
+  position: relative;
+  align-self: stretch;
+  margin-bottom: 8px;
+}
+
+/* Заголовки разделов (1, 2, 3, 4, 5, 6 пункты) */
+.frame-19 .div6,
+.frame-19 .div7,
+.frame-19 .div8,
+.frame-19 .div9 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  line-height: 130%;
+  font-weight: 700;
+  position: relative;
+  align-self: stretch;
+  margin-top: 16px;
+  margin-bottom: 4px;
+}
+
+/* ⚡️ ИСПРАВЛЕНИЕ: Красим заголовки разделов H2 (и их возможные дочерние элементы) в фирменный #b13f2b */
+.frame-19 h2.div-6-span,
+.frame-19 h2.div-7-span,
+.frame-19 h2.div-8-span,
+.frame-19 h2.div-9-span,
+.frame-19 .div-6-span,
+.frame-19 .div-7-span,
+.frame-19 .div-8-span,
+.frame-19 .div-9-span {
+  color: #b13f2b !important;
+}
+
+/* Обёртки текстовых блоков */
+.frame-20,
+.frame-21,
+.frame-22,
+.frame-23,
+.frame-24,
+.frame-25 {
+  padding: 0;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+
+/* Текст параграфов под твои точные длинные классы */
+.frame-19 ._1-1-6670000000-1186658000000-62-1-2-1-3-152,
+.frame-19 ._2-1-e-mail-2-2-cookies,
+.frame-19 ._3-1,
+.frame-19 ._4-1-e-mail-4-2-4-3,
+.frame-19 ._5-1-5-2-30,
+.frame-19 ._6-1-4-prom-bk-ru {
+  color: #b3b9c1;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 150%;
+  font-weight: 400;
+  position: relative;
+  flex: 1;
+}
+
+/* Внутренние маркированные списки с точками */
+._2-1-e-mail-2-2-cookies-span2,
+._3-1-span2 {
+  list-style-type: disc !important;
+  padding-left: 20px !important;
+  margin-top: 10px !important;
+  margin-bottom: 10px !important;
+}
+
+._2-1-e-mail-2-2-cookies-span2 li,
+._3-1-span2 li {
+  color: #b3b9c1;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 150%;
+  margin-bottom: 6px;
+}
+
+/* ==========================================================================
+   АДАПТИВНЫЕ МЕДИА-ЗАПРОСЫ
+   ========================================================================== */
+@media screen and (max-width: 560px) {
+  .frame-19 {
+    padding: 24px 16px;
+    gap: 14px;
+  }
+  .frame-19 .div5 {
+    font-size: 32px !important;
+  }
+  .frame-19 .div6,
+  .frame-19 .div7,
+  .frame-19 .div8,
+  .frame-19 .div9 {
+    font-size: 18px !important;
+  }
+  .frame-19 ._1-1-6670000000-1186658000000-62-1-2-1-3-152,
+  .frame-19 ._2-1-e-mail-2-2-cookies,
+  .frame-19 ._3-1,
+  .frame-19 ._4-1-e-mail-4-2-4-3,
+  .frame-19 ._5-1-5-2-30,
+  .frame-19 ._6-1-4-prom-bk-ru {
+    font-size: 14px !important;
+  }
+}
