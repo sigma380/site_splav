@@ -8,8 +8,22 @@ document.addEventListener('componentsLoaded', () => {
   const partnersTrack = document.getElementById('partnersTrack');
   if (partnersTrack) {
     const originalContent = partnersTrack.innerHTML;
-    // Дублируем содержимое 4 раза, чтобы в сумме получилось 5 одинаковых блоков подряд
-    partnersTrack.innerHTML = originalContent + originalContent + originalContent + originalContent + originalContent;
+    partnersTrack.innerHTML = originalContent.repeat(5);
+
+    const updatePartnerShift = () => {
+      const shift = partnersTrack.scrollWidth / 5;
+      partnersTrack.style.setProperty('--partner-shift', `-${shift}px`);
+    };
+
+    // Ждём загрузки картинок, чтобы scrollWidth посчитался по реальным размерам
+    if (document.readyState === 'complete') {
+      updatePartnerShift();
+    } else {
+      window.addEventListener('load', updatePartnerShift, { once: true });
+    }
+
+    updatePartnerShift();
+    window.addEventListener('resize', updatePartnerShift);
   }
 
   // --- 1. ЛОГИКА ОРАНЖЕВОЙ КНОПКИ "ВВЕРХ" ---
