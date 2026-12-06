@@ -54,20 +54,24 @@ async def send_order(
     validate_config()
     smtp_port = int(SMTP_PORT_RAW)
 
+    saved_files: list[tuple[str, bytes, str]] = []
+    for file in order_files:
+        if file and file.filename:
+            content = await file.read()
+            saved_files.append((file.filename, content, file.content_type or "application/octet-stream"))
+
+    tg_message = (
+        "🚀 <b>Новая заявка с сайта СПЛАВ!</b>\n\n"
+        f"👤 <b>Контакты:</b> {user_contact}\n"
+        f"📝 <b>Описание:</b> {order_description or 'Не указано'}\n"
+        f"📎 <b>Файлов прикреплено:</b> {len(saved_files)}"
+    )
+
+    tg_ok = False
+    email_ok = False
+    errors: list[str] = []
+
     try:
-        saved_files: list[tuple[str, bytes, str]] = []
-        for file in order_files:
-            if file and file.filename:
-                content = await file.read()
-                saved_files.append((file.filename, content, file.content_type or "application/octet-stream"))
-
-        tg_message = (
-            "🚀 <b>Новая заявка с сайта СПЛАВ!</b>\n\n"
-            f"👤 <b>Контакты:</b> {user_contact}\n"
-            f"📝 <b>Описание:</b> {order_description or 'Не указано'}\n"
-            f"📎 <b>Файлов прикреплено:</b> {len(saved_files)}"
-        )
-
         async with httpx.AsyncClient(timeout=15.0) as client:
             tg_resp = await client.post(
                 f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage",
@@ -86,7 +90,14 @@ async def send_order(
                     files={"document": (filename, file_bytes, content_type)},
                 )
                 doc_resp.raise_for_status()
+        tg_ok = True
+    except Exception as e:
+        err_text = repr(e)
+        errors.append(f"Telegram: {err_text}")
+        print(f"Ошибка при отправке в Telegram: {err_text}", flush=True)
+        traceback.print_exc()
 
+    try:
         msg = EmailMessage()
         msg["Subject"] = f"Новая заявка с сайта от: {user_contact[:30]}"
         msg["From"] = SMTP_USER
@@ -108,13 +119,14 @@ async def send_order(
         with smtplib.SMTP_SSL(SMTP_SERVER, smtp_port, timeout=15) as server:
             server.login(SMTP_USER, SMTP_PASSWORD)
             server.send_message(msg)
-
-        return JSONResponse({"success": True, "message": "Заявка успешно отправлена"})
-
-    except HTTPException:
-        raise
+        email_ok = True
     except Exception as e:
         err_text = repr(e)
-        print(f"Ошибка при обработке заявки: {err_text}", flush=True)
+        errors.append(f"SMTP: {err_text}")
+        print(f"Ошибка при отправке на Email: {err_text}", flush=True)
         traceback.print_exc()
-        raise HTTPException(status_code=500, detail=err_text)
+
+    if not tg_ok and not email_ok:
+        raise HTTPException(status_code=500, detail="; ".join(errors))
+
+    return JSONResponse({"success": True, "message": "Заявка успешно отправлена"})
