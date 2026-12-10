@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content">
-  <title>СПЛАВ — Контакты производства в Екатеринбурге</title>
-  <meta name="description" content="Контакты производственной компании СПЛАВ в Екатеринбурге: адрес ул. Альпинистов, 62, телефон +7 (992) 348-32-06 и почта 4_prom@bk.ru.">
+  <title>СПЛАВ — Контакты производства металлообработки в Екатеринбурге</title>
+  <meta name="description" content="Контакты производственной компании СПЛАВ в Екатеринбурге: адрес цеха ул. Альпинистов, 62, телефон отдела продаж +7 (992) 348-32-06, почта 4_prom@bk.ru. Круглосуточный режим работы 24/7, приём чертежей и ТЗ на расчёт.">
   <link rel="canonical" href="https://ваш-сайт.ru/contacts">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="СПЛАВ — Контакты производства в Екатеринбурге">
-  <meta property="og:description" content="Контакты производственной компании СПЛАВ в Екатеринбурге: адрес ул. Альпинистов, 62, телефон +7 (992) 348-32-06 и почта 4_prom@bk.ru.">
+  <meta property="og:description" content="Контакты производства СПЛАВ в Екатеринбурге: ул. Альпинистов, 62, тел. +7 (992) 348-32-06, 4_prom@bk.ru. Работаем круглосуточно 24/7.">
   <meta property="og:url" content="https://ваш-сайт.ru/contacts">
 
   <link rel="stylesheet" href="./vars.css">
@@ -21,7 +21,17 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Organization",
+        "@type": "ContactPage",
+        "name": "Контакты производства СПЛАВ в Екатеринбурге",
+        "description": "Адрес производственного цеха, контакты отдела продаж и инженерного отдела компании СПЛАВ в Екатеринбурге.",
+        "url": "https://ваш-сайт.ru/contacts",
+        "mainEntity": {
+          "@id": "https://ваш-сайт.ru/#organization"
+        }
+      },
+      {
+        "@type": ["Organization", "LocalBusiness"],
+        "@id": "https://ваш-сайт.ru/#organization",
         "name": "СПЛАВ",
         "description": "Комплексная металлообработка и производство металлоизделий полного цикла в Екатеринбурге.",
         "url": "https://ваш-сайт.ru/",
@@ -31,8 +41,13 @@
           "@type": "PostalAddress",
           "streetAddress": "улица Альпинистов, 62",
           "addressLocality": "Екатеринбург",
+          "addressRegion": "Свердловская область",
           "addressCountry": "RU"
         },
+        "areaServed": [
+          { "@type": "City", "name": "Екатеринбург" },
+          { "@type": "AdministrativeArea", "name": "Свердловская область" }
+        ],
         "openingHoursSpecification": [
           {
             "@type": "OpeningHoursSpecification",
@@ -48,6 +63,12 @@
             "opens": "00:00",
             "closes": "23:59"
           }
+        ],
+        "knowsAbout": [
+          "Металлообработка в Екатеринбурге",
+          "Производство металлоизделий полного цикла",
+          "Расчёт стоимости металлообработки по чертежам и ТЗ",
+          "Изготовление деталей и металлоконструкций на заказ"
         ]
       },
       {
